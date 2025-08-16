@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Portfolio - Task 04</title>
+  <style>
+    /* Fonts */
+    @import url('https://fonts.googleapis.com/css2?family=Comillas+Negras&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Comillas Negras', sans-serif;
+      background: #0d0d0d url('https://www.transparenttextures.com/patterns/stardust.png') repeat;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    /* Navigation */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.8);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      z-index: 1000;
+      transition: background 0.3s;
+    }
+
+    nav.scrolled {
+      background: #0077ff;
+    }
+
+    nav .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #00f2fe;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 30px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-size: 18px;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #00f2fe;
+    }
+
+    /* Hero Section */
+    #home {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(135deg, #0077ff, #00f2fe);
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    #home h1 {
+      font-size: 48px;
+      margin-bottom: 20px;
+      color: #fff;
+      text-shadow: 0 0 10px #00f2fe;
+    }
+
+    #home p {
+      font-size: 20px;
+      margin-bottom: 30px;
+      max-width: 700px;
+    }
+
+    #home img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 5px solid #00f2fe;
+      box-shadow: 0 0 20px #00f2fe;
+    }
+
+    /* About Section */
+    #about {
+      padding: 100px 20px;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    }
+
+    #about h2 {
+      text-align: center;
+      font-size: 36px;
+      margin-bottom: 50px;
+      color: #00f2fe;
+      text-shadow: 0 0 10px #00f2fe;
+    }
+
+    #about .content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+    }
+
+    #about .card {
+      background: rgba(255,255,255,0.05);
+      border-radius: 20px;
+      padding: 30px;
+      width: 300px;
+      text-align: center;
+      backdrop-filter: blur(10px);
+      transition: transform 0.3s;
+    }
+
+    #about .card:hover {
+      transform: scale(1.05);
+    }
+
+    #about .circle {
+      width: 100px;
+      height: 100px;
+      background: radial-gradient(circle, #43e97b, #38f9d7);
+      border-radius: 50%;
+      margin: 0 auto 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: bold;
+      color: white;
+      font-size: 18px;
+      box-shadow: 0 0 15px #38f9d7;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      background: #111;
+      color: #00f2fe;
+      font-size: 16px;
+    }
+
+    @media(max-width:768px) {
+      nav {
+        padding: 15px 20px;
+      }
+
+      nav ul {
+        gap: 15px;
+      }
+
+      #home h1 {
+        font-size: 36px;
+      }
+
+      #about .content {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="logo">PRODIGY INFOTECH</div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Me</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home">
+    <img src="https://via.placeholder.com/180" alt="Profile Photo">
+    <h1>Hello, I'm Your Name</h1>
+    <p>Web Developer | Frontend Enthusiast | Building interactive and visually appealing web experiences using HTML, CSS, and JavaScript.</p>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="content">
+      <div class="card">
+        <div class="circle">🎓</div>
+        <h3>Education</h3>
+        <p>Bachelor's in Computer Science. Passionate about building web applications and learning new technologies.</p>
+      </div>
+      <div class="card">
+        <div class="circle">💼</div>
+        <h3>Experience</h3>
+        <p>Internship at Prodigy Infotech, built interactive projects including Weather App, Tic-Tac-Toe, and portfolio websites.</p>
+      </div>
+      <div class="card">
+        <div class="circle">💻</div>
+        <h3>Skills</h3>
+        <p>HTML, CSS, JavaScript, React, Responsive Design, Frontend Development, UI/UX Design.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Your Name | Built with ❤️ for Task-04 - PRODIGY INFOTECH
+  </footer>
+
+  <script>
+    // Change nav background on scro
